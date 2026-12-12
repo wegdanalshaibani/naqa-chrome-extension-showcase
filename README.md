@@ -1,6 +1,6 @@
 # Naqa (نقاء) — High-Performance Chromium Productivity Extension
 
-**Platform:** Chrome Manifest V3 • **Focus:** Zero-Latency Request Filtering • DOM Control • Automated Releases
+**Platform:** Chrome Manifest V3 • **Focus:** Zero-Latency Request Filtering • DOM Control • Automated Releases • **Case Study:** [LinkedIn Post](https://www.linkedin.com/posts/wegdan-mohammed-al-shaibani-666426147_aevaeuaeqabraepaesaenaehaesaepaeuaepaes-aepaesaesaeuaeqaeyaerabraepaesaeyaeraeyaer-activity-7437974027161362432-aJ4_)
 
 ---
 
